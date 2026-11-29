@@ -67,22 +67,6 @@ Personal assistants answer you. Employees do a job: they own an outcome, work on
 | Finance | Send invoices, chase payments, reconcile the books | Cash collected |
 | Store ops | Update listings, prices and orders | Orders shipped |
 
-## Compared
-
-<p align="center"><img src="docs/assets/compare.png" alt="Hammock is a work view for a fleet of agents; OpenAI dots, Grok Bot, OpenDots, Rakazo and OpenMausBot are chat apps for one or a few bots" width="820"></p>
-
-| | Hammock | OpenAI dots | Grok Bot | Rakazo | OpenMausBot | OpenDots |
-|---|---|---|---|---|---|---|
-| Main interface | Work view: steps, diffs, live screens | Chat | Chat | Chat | Chat | Chat and docs |
-| Agents | Fleets of 100 | One per plan | A few bots | A team of bots | A team of bots | A few dots |
-| Runs on | Your servers | OpenAI's cloud | xAI's cloud | Your machine or a sandbox provider | Your machine, plus a cloud computer | Your servers, plus CopilotKit's backend |
-| Isolated workspaces | Yes, one per team | No | Not documented | Shared or private computers | Not documented | Spaces |
-| Apps | Native Swift, Mac and iOS | ChatGPT apps | Mac and iOS | Electron, iOS, Android | Desktop | Web and mobile |
-| Agent | Claude Code, Codex | GPT-6 Astra | Grok | Any model | Claude, Codex | Any model |
-| Open source | Yes | No | No | Apache-2.0 | Apache-2.0 | MIT |
-
-Checked October 2026. Links: [dots](https://openai.com/index/introducing-dots/), [Grok Bot](https://docs.x.ai/grok-bot/faq), [Rakazo](https://github.com/elie222/rakazo), [OpenMausBot](https://github.com/milind-soni/OpenMausBot), [OpenDots](https://github.com/CopilotKit/OpenDots).
-
 ## Layout
 
 | Folder | |
