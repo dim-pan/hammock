@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Open_source-0D0D0D?style=for-the-badge&logo=github&logoColor=white" alt="Open source">
 </p>
 
-<p align="center"><img src="docs/assets/banner-report.jpg" alt="Hammock on Mac and iPhone: the growth agent's launch report with real numbers, 28,322 visitors, daily visitors and top traffic sources" width="900"></p>
+<p align="center"><img src="docs/assets/banner-fz.jpg" alt="Hammock on Mac and iPhone: the growth agent opened the Formula Zero site in its own browser, then reported 28,322 visitors and 16,376 drivers with daily visitors and top traffic sources" width="900"></p>
 
 Hammock is an open-source command center for always-on AI agents: Claude Code and Codex agents that each get their own computer and browser, on servers you own, set up from ready-made VM templates, with your own Claude and Codex logins. You manage them from a native app on Mac and iPhone that shows their work the way Codex does, and you can step in at any time. Your logins, files and data never leave your machines.
 
