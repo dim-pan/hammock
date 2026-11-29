@@ -12,7 +12,7 @@ Formerly Overtime (read as unpaid extra work and burnout). Olympus was considere
 
 ## Logo
 
-<img src="assets/logo.png" alt="Hammock: a pixel hammock between two posts, and the wordmark" width="360">
+<img src="assets/logo-hammock.png" alt="Hammock: a pixel hammock between two posts, and the wordmark" width="360">
 
 A red-and-white striped hammock between two black posts, in the retro pixel style, with a heavy pixel wordmark. Concept art; to be redrawn as vector.
 
@@ -45,9 +45,9 @@ To revisit with the new mark.
 
 | File | Use |
 |---|---|
-| [`logo.png`](assets/logo.png) | Mark and wordmark |
-| [`hero.jpg`](assets/hero.jpg) | README hero |
-| [`social-preview.jpg`](assets/social-preview.jpg) | GitHub social preview, X |
+| [`logo-hammock.png`](assets/logo-hammock.png) | Mark and wordmark |
+| [`hero-hammock.jpg`](assets/hero-hammock.jpg) | README hero |
+| [`social-preview-hammock.jpg`](assets/social-preview-hammock.jpg) | GitHub social preview, X |
 | [`week-card.jpg`](assets/week-card.jpg) | "This week from the hammock" share card (example numbers) |
 
 AI-generated concepts (`company-os/design/hammock/gen.py`); final assets get redrawn.

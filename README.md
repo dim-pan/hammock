@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/assets/logo.png" alt="Hammock" width="360"></p>
+<p align="center"><img src="docs/assets/logo-hammock.png" alt="Hammock" width="360"></p>
 
 <h1 align="center">Run your business from the hammock</h1>
 
@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Open_source-0D0D0D?style=for-the-badge&logo=github&logoColor=white" alt="Open source">
 </p>
 
-<p align="center"><img src="docs/assets/hero.jpg" alt="Someone relaxing in a hammock between two palms while a grid of agent windows (browser, ads chart, code, inbox, spreadsheet) gets the work done" width="900"></p>
+<p align="center"><img src="docs/assets/hero-hammock.jpg" alt="Someone relaxing in a hammock between two palms while a grid of agent windows (browser, ads chart, code, inbox, spreadsheet) gets the work done" width="900"></p>
 
 Hammock is an open-source command center for always-on AI agents: Claude Code and Codex agents that each get their own computer and browser, on servers you own, set up from ready-made VM templates, with your own Claude and Codex logins. You manage them from a native app on Mac and iPhone that shows their work the way Codex does, and you can step in at any time. Your logins, files and data never leave your machines.
 
