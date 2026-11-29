@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/assets/logo-hammock.png" alt="Hammock" width="360"></p>
 
-<h1 align="center">Get it done from the hammock.</h1>
+<h1 align="center">Your AI team, on your server, in your pocket</h1>
 
 <h3 align="center">AI agents that browse, build and report back, around the clock, on your own server.<br>Open-source Grok Bots / Muse / Dots.</h3>
 
