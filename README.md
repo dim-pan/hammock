@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Open_source-0D0D0D?style=for-the-badge&logo=github&logoColor=white" alt="Open source">
 </p>
 
-<p align="center"><img src="docs/assets/banner.jpg" alt="Hammock on Mac and iPhone: the growth agent read Hacker News in its own browser, with every step, the page it saw and its answer in one view" width="900"></p>
+<p align="center"><img src="docs/assets/banner-report.jpg" alt="Hammock on Mac and iPhone: the growth agent's launch report with real numbers, 28,322 visitors, daily visitors and top traffic sources" width="900"></p>
 
 Hammock is an open-source command center for always-on AI agents: Claude Code and Codex agents that each get their own computer and browser, on servers you own, set up from ready-made VM templates, with your own Claude and Codex logins. You manage them from a native app on Mac and iPhone that shows their work the way Codex does, and you can step in at any time. Your logins, files and data never leave your machines.
 
@@ -68,6 +68,8 @@ Personal assistants answer you. Employees do a job: they own an outcome, work on
 | Store ops | Update listings, prices and orders | Orders shipped |
 
 ## Compared
+
+<p align="center"><img src="docs/assets/compare.png" alt="Hammock is a work view for a fleet of agents; OpenAI dots, Grok Bot, OpenDots, Rakazo and OpenMausBot are chat apps for one or a few bots" width="820"></p>
 
 | | Hammock | OpenAI dots | Grok Bot | Rakazo | OpenMausBot | OpenDots |
 |---|---|---|---|---|---|---|
