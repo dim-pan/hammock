@@ -2,7 +2,7 @@
 
 ## Name line
 
-Run your business from the hammock.
+Run your life and business from the hammock.
 
 ## One line
 
@@ -58,7 +58,7 @@ Share card: "This week from the hammock: 3 campaigns launched, 41 leads, $2.3k r
 
 ## Taglines
 
-- Run your business from the hammock.
+- Run your life and business from the hammock.
 - Your agents work. You watch from the hammock. (Not from a Telegram thread.)
 - Scale your workforce with compute, not headcount.
 

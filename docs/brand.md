@@ -4,7 +4,7 @@
 
 **Hammock.** Your agents do the work while you relax: effortless and cozy, things done for you. Say "Hammock AI" where the word alone is ambiguous.
 
-Headline: *Run your business from the hammock.*
+Headline: *Run your life and business from the hammock.* For your personal assistant and your work agents alike.
 
 Why: the name is about the outcome, not the tool. Seeing what your agents do (the Telegram angle) lives in the taglines. It also scales from a messaging app today to the full stack for personal agents doing real work.
 
@@ -46,7 +46,9 @@ To revisit with the new mark.
 | File | Use |
 |---|---|
 | [`logo-hammock.png`](assets/logo-hammock.png) | Mark and wordmark |
-| [`hero-hammock.jpg`](assets/hero-hammock.jpg) | README hero |
+| [`banner.jpg`](assets/banner.jpg) | README banner: real Mac and iPhone screenshots |
+| [`hero-hammock.jpg`](assets/hero-hammock.jpg) | Pixel scene, for posts |
+| [`app-mac.jpg`](assets/app-mac.jpg), [`app-iphone.jpg`](assets/app-iphone.jpg) | Real app screenshots |
 | [`social-preview-hammock.jpg`](assets/social-preview-hammock.jpg) | GitHub social preview, X |
 | [`week-card.jpg`](assets/week-card.jpg) | "This week from the hammock" share card (example numbers) |
 

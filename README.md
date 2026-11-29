@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/assets/logo-hammock.png" alt="Hammock" width="360"></p>
 
-<h1 align="center">Run your business from the hammock</h1>
+<h1 align="center">Run your life and business from the hammock</h1>
 
 <h3 align="center">The command center for always-on AI agents doing real work.</h3>
 
@@ -13,11 +13,11 @@
   <img src="https://img.shields.io/badge/Open_source-0D0D0D?style=for-the-badge&logo=github&logoColor=white" alt="Open source">
 </p>
 
-<p align="center"><img src="docs/assets/hero-hammock.jpg" alt="Someone relaxing in a hammock between two palms while a grid of agent windows (browser, ads chart, code, inbox, spreadsheet) gets the work done" width="900"></p>
+<p align="center"><img src="docs/assets/banner.jpg" alt="Hammock on Mac and iPhone: the growth agent read Hacker News in its own browser, with every step, the page it saw and its answer in one view" width="900"></p>
 
 Hammock is an open-source command center for always-on AI agents: Claude Code and Codex agents that each get their own computer and browser, on servers you own, set up from ready-made VM templates, with your own Claude and Codex logins. You manage them from a native app on Mac and iPhone that shows their work the way Codex does, and you can step in at any time. Your logins, files and data never leave your machines.
 
-Also an alternative to Paperclip, OpenClaw and Hermes Agent.
+Also an alternative to Paperclip, OpenClaw, Hermes Agent, Muse and Instinct.
 
 <p align="center">
   <a href="docs/deploy.md#hetzner"><img src="https://img.shields.io/badge/Deploy_on-Hetzner-D50C2D?style=flat-square&logo=hetzner&logoColor=white" alt="Deploy on Hetzner"></a>
@@ -38,13 +38,13 @@ The solopreneurs and businesses that win will be the ones that figure out how to
 
 ## See it work
 
-<p align="center"><img src="docs/assets/app.jpg" alt="Hammock: the Growth agent has set up an ads campaign in its own browser, shown live in the app, and waits for approval" width="900"></p>
+<p align="center"><img src="docs/assets/app-mac.jpg" alt="Hammock on Mac: the growth agent's steps as a timeline, a card with the page it browsed, its answer, and its browser live on the right" width="900"></p>
 
-Growth set up a $40/day campaign in Ads Manager on its own browser. You watch it live, then approve or take over.
+Asked for the best Show HN launches, Growth opened Hacker News in its own browser, hit a rate limit, retried, and read the page. Every step is on the left, the browser it used is on the right, and you can take over at any moment.
 
-<p align="center"><img src="docs/assets/app-engineering.jpg" alt="Hammock: the Engineer agent fixed a checkout bug, ran the tests, and is clicking Pay on localhost:3000 in its own browser" width="900"></p>
+<p align="center"><img src="docs/assets/app-iphone.jpg" alt="Hammock on iPhone: agents by workspace with their latest line, and the same steps and browser card in the chat" width="700"></p>
 
-Engineer fixed the checkout button, ran the tests, and checked it on `localhost:3000` in its own browser, all on the server.
+The same work on your phone: your agents by workspace, what each said last, and every step and page behind an answer. Messages, dictation, the live browser and takeover all work from the iPhone.
 
 ## What you get
 
