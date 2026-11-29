@@ -1,5 +1,9 @@
 # Messaging
 
+## Name line
+
+Message and manage your agents from Olympus.
+
 ## One line
 
 The command center for always-on AI agents doing real work.
@@ -19,7 +23,7 @@ From personal assistants to AI employees: agents you can manage, watch and measu
 
 ## Our edge
 
-Everyone now has always-on agents with their own computer and browser (OpenAI dots, Grok Bot, Rakazo, OpenMausBot, OpenDots). They are all chat apps for a few assistants. Overtime is different in three ways:
+Everyone now has always-on agents with their own computer and browser (OpenAI dots, Grok Bot, Rakazo, OpenMausBot, OpenDots). They are all chat apps for a few assistants. Olympus is different in three ways:
 
 1. **A work view, not a chat:** steps, diffs, files and live screens, like Codex.
 2. **Built for fleets:** 100 agents, isolated workspaces, on your own servers.
@@ -40,9 +44,20 @@ Move the agents to the cloud, keep the app: always-on agents on your VMs, a comp
 
 The solopreneurs and businesses that win will be the ones that figure out how to run tens to hundreds of always-on AI agents: doing productive work, coordinating with each other, and knowing when to hand off to a human.
 
+## Where it starts
+
+A messaging and management app for your agents, between Telegram or WhatsApp and Claude Code or Grok Bots. It grows into the full stack for personal agents doing real work, for solopreneurs.
+
+## First angle to test
+
+Always-on agents are the future, but Telegram sucks for doing real work with them.
+
+Key visual: a Telegram "Done ✅" next to the app's work view (steps, live browser, approve button).
+
 ## Taglines
 
-- AI workers that never clock out.
+- Message and manage your agents from Olympus.
+- See everything from the top.
 - Scale your workforce with compute, not headcount.
 
 ## What we never say
