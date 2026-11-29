@@ -2,7 +2,7 @@
 
 ## Name line
 
-Message and manage your agents from Olympus.
+Run your business from the hammock.
 
 ## One line
 
@@ -23,7 +23,7 @@ From personal assistants to AI employees: agents you can manage, watch and measu
 
 ## Our edge
 
-Everyone now has always-on agents with their own computer and browser (OpenAI dots, Grok Bot, Rakazo, OpenMausBot, OpenDots). They are all chat apps for a few assistants. Olympus is different in three ways:
+Everyone now has always-on agents with their own computer and browser (OpenAI dots, Grok Bot, Rakazo, OpenMausBot, OpenDots). They are all chat apps for a few assistants. Hammock is different in three ways:
 
 1. **A work view, not a chat:** steps, diffs, files and live screens, like Codex.
 2. **Built for fleets:** 100 agents, isolated workspaces, on your own servers.
@@ -54,10 +54,12 @@ Always-on agents are the future, but Telegram sucks for doing real work with the
 
 Key visual: a Telegram "Done ✅" next to the app's work view (steps, live browser, approve button).
 
+Share card: "This week from the hammock: 3 campaigns launched, 41 leads, $2.3k revenue."
+
 ## Taglines
 
-- Message and manage your agents from Olympus.
-- See everything from the top.
+- Run your business from the hammock.
+- Your agents work. You watch from the hammock. (Not from a Telegram thread.)
 - Scale your workforce with compute, not headcount.
 
 ## What we never say

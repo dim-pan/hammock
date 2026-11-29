@@ -2,17 +2,17 @@
 
 ## Name
 
-**Olympus.** From the top of the mountain you see everything, and steer your agents below. Say "Olympus AI" where the word alone is ambiguous.
+**Hammock.** Your agents do the work while you relax: effortless and cozy, things done for you. Say "Hammock AI" where the word alone is ambiguous.
 
-Line: *Message and manage your agents from Olympus.*
+Headline: *Run your business from the hammock.*
 
-Why: it should feel effortless, agents working around the clock for you, and it has to scale from a messaging app today to the full stack for personal agents doing real work. A Greek name from a Greek founder.
+Why: the name is about the outcome, not the tool. Seeing what your agents do (the Telegram angle) lives in the taglines. It also scales from a messaging app today to the full stack for personal agents doing real work.
 
-Formerly Overtime, dropped because it reads as unpaid extra work and burnout.
+Formerly Overtime (read as unpaid extra work and burnout). Olympus was considered and dropped: too much about control.
 
 ## Logo
 
-A mountain-peak mark in a clean retro style. Not drawn yet; the old punch-clock wordmark ([`logo.png`](assets/logo.png)) is retired.
+A simple hammock between two posts or palms, in the retro pixel style. Not drawn yet; the old punch-clock wordmark ([`logo.png`](assets/logo.png)) is retired.
 
 ## Colour: Signal, cooled
 
@@ -35,8 +35,8 @@ To revisit with the new mark.
 
 ## Motifs
 
-- **The summit:** the app, where you see every agent at once.
-- **The view below:** agents at work, each in its own lane.
+- **The hammock:** you, at rest, with the work getting done.
+- **The week in review:** share cards with real numbers, e.g. "This week from the hammock: 3 campaigns launched, 41 leads, $2.3k revenue."
 - **Stamps:** status (Working, Needs you, Idle, Stopped).
 
 ## Assets
@@ -49,9 +49,10 @@ To revisit with the new mark.
 
 AI-generated concepts; final assets get redrawn.
 
-## Name conflicts to watch
+## Name checks
 
-- Athena Intelligence calls its enterprise agent platform "Olympus" (regulated enterprises).
-- xMachina's "Olympus OS" (business agents).
-- Olympus the camera and medical brand, outside software.
-- The `olympus` GitHub handles are taken; the repo is `dim-pan/olympus`.
+- Hammock (usehammock.co), a16z-backed, sells health insurance to startups and lists itself under AI agents. Different category, similar founder audience.
+- Run USPTO and EUIPO trademark searches before anything is printed.
+- GitHub: `hammock`, `hammockhq`, `gethammock` and `usehammock` are taken (empty); `hammock-ai` and `hammockapp` are free. The repo is `dim-pan/hammock`.
+- Domains to check: `hammock.so`, `gethammock.app`.
+- Runner-up: Cabana (no AI conflicts; `cabanahq`, `getcabana`, `usecabana` free on GitHub).

@@ -1,6 +1,6 @@
-<h1 align="center">Olympus</h1>
+<h1 align="center">Hammock</h1>
 
-<p align="center"><em>Message and manage your agents from Olympus.</em></p>
+<p align="center"><em>Run your business from the hammock.</em></p>
 
 <h2 align="center">The command center for always-on AI agents doing real work</h2>
 
@@ -15,7 +15,7 @@
 
 <p align="center"><img src="docs/assets/hero.jpg" alt="A punch clock feeding a grid of hundreds of desks, each with an AI employee at its own computer" width="900"></p>
 
-Olympus is an open-source command center for always-on AI agents: Claude Code and Codex agents that each get their own computer and browser, on servers you own, set up from ready-made VM templates, with your own Claude and Codex logins. You manage them from a native app on Mac and iPhone that shows their work the way Codex does, and you can step in at any time. Your logins, files and data never leave your machines.
+Hammock is an open-source command center for always-on AI agents: Claude Code and Codex agents that each get their own computer and browser, on servers you own, set up from ready-made VM templates, with your own Claude and Codex logins. You manage them from a native app on Mac and iPhone that shows their work the way Codex does, and you can step in at any time. Your logins, files and data never leave your machines.
 
 Also an alternative to Paperclip, OpenClaw and Hermes Agent.
 
@@ -38,11 +38,11 @@ The solopreneurs and businesses that win will be the ones that figure out how to
 
 ## See it work
 
-<p align="center"><img src="docs/assets/app.jpg" alt="Olympus: the Growth agent has set up an ads campaign in its own browser, shown live in the app, and waits for approval" width="900"></p>
+<p align="center"><img src="docs/assets/app.jpg" alt="Hammock: the Growth agent has set up an ads campaign in its own browser, shown live in the app, and waits for approval" width="900"></p>
 
 Growth set up a $40/day campaign in Ads Manager on its own browser. You watch it live, then approve or take over.
 
-<p align="center"><img src="docs/assets/app-engineering.jpg" alt="Olympus: the Engineer agent fixed a checkout bug, ran the tests, and is clicking Pay on localhost:3000 in its own browser" width="900"></p>
+<p align="center"><img src="docs/assets/app-engineering.jpg" alt="Hammock: the Engineer agent fixed a checkout bug, ran the tests, and is clicking Pay on localhost:3000 in its own browser" width="900"></p>
 
 Engineer fixed the checkout button, ran the tests, and checked it on `localhost:3000` in its own browser, all on the server.
 
@@ -56,7 +56,7 @@ Engineer fixed the checkout button, ran the tests, and checked it on `localhost:
 
 ## From assistant to employee
 
-Personal assistants answer you. Employees do a job: they own an outcome, work on a schedule, show their work and answer to you. Olympus makes that leap: agents you can manage, watch and measure, doing jobs that make money.
+Personal assistants answer you. Employees do a job: they own an outcome, work on a schedule, show their work and answer to you. Hammock makes that leap: agents you can manage, watch and measure, doing jobs that make money.
 
 | Job | What they do | What you see |
 |---|---|---|
@@ -69,7 +69,7 @@ Personal assistants answer you. Employees do a job: they own an outcome, work on
 
 ## Compared
 
-| | Olympus | OpenAI dots | Grok Bot | Rakazo | OpenMausBot | OpenDots |
+| | Hammock | OpenAI dots | Grok Bot | Rakazo | OpenMausBot | OpenDots |
 |---|---|---|---|---|---|---|
 | Main interface | Work view: steps, diffs, live screens | Chat | Chat | Chat | Chat | Chat and docs |
 | Agents | Fleets of 100 | One per plan | A few bots | A team of bots | A team of bots | A few dots |
