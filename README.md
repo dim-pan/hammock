@@ -2,7 +2,7 @@
 
 <h1 align="center">Get it done from the hammock.</h1>
 
-<h3 align="center">AI agents that browse, build and report back, around the clock, on your own server. Open-source Grok Bots / Muse / Dots.</h3>
+<h3 align="center">AI agents that browse, build and report back, around the clock, on your own server.<br>Open-source Grok Bots / Muse / Dots.</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Codex--style_app-0D0D0D?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMiIgeT0iNCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE2IiByeD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIi8%2BPHBhdGggZD0iTTYgMTBsMyAyLTMgMk0xMSAxNWg1IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg%3D%3D" alt="Codex-style app">
@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Open_source-0D0D0D?style=for-the-badge&logo=github&logoColor=white" alt="Open source">
 </p>
 
-<p align="center"><img src="docs/assets/banner-hammock.jpg" alt="Hammock on Mac and iPhone: the growth agent opened the Formula Zero site in its own browser, then reported 28,322 visitors and 16,376 drivers with daily visitors and top traffic sources" width="900"></p>
+<p align="center"><img src="docs/assets/banner-hammock-2.jpg" alt="Hammock on Mac and iPhone: the growth agent opened the Formula Zero site in its own browser, then reported 28,322 visitors and 16,376 drivers with daily visitors and top traffic sources" width="900"></p>
 
 Hammock is an open-source command center for always-on AI agents: Claude Code and Codex agents that each get their own computer and browser, on servers you own, set up from ready-made VM templates, with your own Claude and Codex logins. You manage them from a native app on Mac and iPhone that shows their work the way Codex does, and you can step in at any time. Your logins, files and data never leave your machines.
 

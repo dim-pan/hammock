@@ -46,7 +46,7 @@ To revisit with the new mark.
 | File | Use |
 |---|---|
 | [`logo-hammock.png`](assets/logo-hammock.png) | Mark and wordmark |
-| [`banner-hammock.jpg`](assets/banner-hammock.jpg) | README banner: a real launch report on Mac and iPhone |
+| [`banner-hammock-2.jpg`](assets/banner-hammock-2.jpg) | README banner: a real launch report on Mac and iPhone |
 | [`compare.png`](assets/compare.png) | Where Hammock fits among the alternatives |
 | [`hero-hammock.jpg`](assets/hero-hammock.jpg) | Pixel scene, for posts |
 | [`app-mac.jpg`](assets/app-mac.jpg), [`app-iphone.jpg`](assets/app-iphone.jpg) | Real app screenshots |
